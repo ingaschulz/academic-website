@@ -51,3 +51,24 @@
 .personal-photo img{object-fit:cover;filter:saturate(.9) contrast(.98)}
 .personal-grid figcaption{font-size:17px;padding-top:10px}
 @media(max-width:700px){.personal-grid{max-width:480px;gap:20px 12px}}
+
+/* Optional navy and dusty rose palette */
+:root{--bg:#faf8f6;--ink:#233b56;--muted:#666b73;--wine:#a5687c;--line:#e7dce0;--soft:#f5edef}
+.nav{background:rgba(250,248,246,.96)}
+.intro,.simple-list p{color:#596473}
+.primary:hover{background:#874f62}
+.portrait-frame{background:#e9d9de;box-shadow:18px 20px 0 #f0e5e8}
+.ticker{background:#233b56;color:#fffafc}
+.paper{background:#fffefd}
+.tag{background:#f4e6eb;color:#8d5065}
+.policy-item,.timeline>div{border-color:#e2d3da}
+.personal-photo img{filter:saturate(.86) contrast(.97) sepia(.045)}
+:root[data-theme="dark"]{--bg:#1c2330;--ink:#f1edf0;--muted:#c2b9c2;--wine:#e2afbf;--line:#465061;--soft:#2b3040}
+:root[data-theme="dark"] .nav{background:rgba(28,35,48,.96)}
+:root[data-theme="dark"] .paper{background:#27303f;border-color:#465061}
+:root[data-theme="dark"] .tag{background:#463443;color:#f0c3d0}
+:root[data-theme="dark"] .primary{background:#a5687c;color:#fff}
+:root[data-theme="dark"] .primary:hover{background:#b87c90}
+:root[data-theme="dark"] .portrait-frame{background:#47404c;box-shadow:18px 20px 0 #33303c}
+:root[data-theme="dark"] .ticker{background:#26384e;color:#fffafc}
+:root[data-theme="dark"] .policy-item,:root[data-theme="dark"] .timeline>div{border-color:#465061}
