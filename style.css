@@ -118,3 +118,43 @@ nav a{font-weight:500}
 :root[data-theme="dark"] .tag{background:#37303b;color:#e8bdcb}
 :root[data-theme="dark"] .personal-photo{border-color:#454955}
 @media(max-width:700px){.hero{padding-top:65px;padding-bottom:75px;gap:40px}.section{padding-top:80px;padding-bottom:85px}.personal-grid{gap:16px 12px}}
+
+/* Contrast and theme consistency fixes (Nov 2026) */
+:root[data-theme="light"]{--muted:#505c6b;--wine:#92566c;--line:#ded7d9}
+:root:not([data-theme="dark"]){--muted:#505c6b;--wine:#92566c;--line:#ded7d9}
+:root:not([data-theme="dark"]) .paper p,
+:root:not([data-theme="dark"]) .paper small,
+:root:not([data-theme="dark"]) .timeline span,
+:root:not([data-theme="dark"]) .section-head p{color:#505c6b}
+:root:not([data-theme="dark"]) .tag{color:#865066;background:#f5eaee}
+:root:not([data-theme="dark"]) .paper-link,
+:root:not([data-theme="dark"]) .paper-actions summary{color:#92566c}
+.paper p,.timeline span{font-size:14px}
+.paper small{font-size:13px}
+:root[data-theme="dark"]{--bg:#202630;--ink:#f0edf0;--muted:#c3bdc4;--wine:#e2afbf;--line:#454955;--soft:#292e39;color-scheme:dark}
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] main,
+:root[data-theme="dark"] .section{background:#202630;color:#f0edf0}
+:root[data-theme="dark"] .section.tinted{background:#292e39;color:#f0edf0}
+:root[data-theme="dark"] .section h2,
+:root[data-theme="dark"] .section h3,
+:root[data-theme="dark"] .timeline strong,
+:root[data-theme="dark"] .policy-item strong,
+:root[data-theme="dark"] .simple-list strong{color:#f0edf0}
+:root[data-theme="dark"] .timeline span,
+:root[data-theme="dark"] .paper p,
+:root[data-theme="dark"] .paper small,
+:root[data-theme="dark"] .section-head p,
+:root[data-theme="dark"] .contact>p{color:#c3bdc4}
+:root[data-theme="dark"] .timeline time,
+:root[data-theme="dark"] .number,
+:root[data-theme="dark"] .eyebrow{color:#e2afbf}
+:root[data-theme="dark"] .timeline>div,
+:root[data-theme="dark"] .policy-item,
+:root[data-theme="dark"] .paper{border-color:#454955}
+:root[data-theme="dark"] .paper{background:#252c38}
+:root[data-theme="dark"] .paper-actions{border-color:#454955}
+:root[data-theme="dark"] .paper-link,
+:root[data-theme="dark"] .paper-actions summary{color:#e2afbf}
+:root[data-theme="dark"] .tag{background:#463443;color:#f0c3d0}
+:root[data-theme="dark"] .placeholder-note{color:#c3bdc4}
