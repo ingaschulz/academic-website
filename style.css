@@ -162,3 +162,14 @@ nav a{font-weight:500}
 /* Slightly clearer alternating section tint */
 :root{--soft:#f5ecee}
 :root:not([data-theme="dark"]) .tinted{background:#f5ecee}
+
+/* Streamlined hero and icon links beneath portrait */
+.hero h1 em{color:#92566c;font-style:normal}
+:root[data-theme="dark"] .hero h1 em{color:#e2afbf}
+.portrait-social{display:flex;justify-content:center;gap:13px;margin-top:24px;flex-wrap:wrap}
+.social-icon{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;color:var(--wine);background:transparent;transition:background .18s,border-color .18s,transform .18s}
+.social-icon:hover{background:var(--soft);border-color:var(--wine);transform:translateY(-2px)}
+.social-icon:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+:root[data-theme="dark"] .social-icon{color:#e2afbf;border-color:#55515d}
+:root[data-theme="dark"] .social-icon:hover{background:#393241;border-color:#e2afbf}
+@media(max-width:800px){.portrait-social{justify-content:flex-start}}
