@@ -178,3 +178,10 @@ nav a{font-weight:500}
 .portrait-frame{padding:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;border:none!important;border-radius:6px!important;overflow:hidden}
 .portrait-frame img{display:block;width:100%;border-radius:6px}
 :root[data-theme="dark"] .portrait-frame{background:transparent!important;box-shadow:none!important}
+
+/* Policy list: stable two-column alignment and compact coauthor lines */
+.policy-grid{align-items:start}
+.policy-item{min-width:0;align-items:flex-start}
+.policy-item>div{min-width:0;flex:1}
+.policy-item small{line-height:1.55;overflow-wrap:break-word}
+.policy-item small+small{margin-top:5px}
