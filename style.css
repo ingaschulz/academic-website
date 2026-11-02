@@ -158,3 +158,7 @@ nav a{font-weight:500}
 :root[data-theme="dark"] .paper-actions summary{color:#e2afbf}
 :root[data-theme="dark"] .tag{background:#463443;color:#f0c3d0}
 :root[data-theme="dark"] .placeholder-note{color:#c3bdc4}
+
+/* Slightly clearer alternating section tint */
+:root{--soft:#f5ecee}
+:root:not([data-theme="dark"]) .tinted{background:#f5ecee}
