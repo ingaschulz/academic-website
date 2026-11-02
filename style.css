@@ -185,3 +185,14 @@ nav a{font-weight:500}
 .policy-item>div{min-width:0;flex:1}
 .policy-item small{line-height:1.55;overflow-wrap:break-word}
 .policy-item small+small{margin-top:5px}
+
+/* Featured digital teaching project */
+.teaching-feature{display:grid;grid-template-columns:minmax(160px,260px) minmax(0,1fr);align-items:center;gap:28px;margin-top:38px;padding:22px;border:1px solid var(--line);border-radius:12px}
+.teaching-feature-art{max-width:260px;overflow:hidden;border-radius:10px}
+.teaching-feature-art svg{display:block}
+.teaching-feature-label{display:block;font-size:10px;letter-spacing:.13em;color:var(--wine);font-weight:700;margin-bottom:7px}
+.teaching-feature h3{font:500 23px 'Playfair Display',serif;margin:0 0 9px}
+.teaching-feature p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 12px}
+.teaching-feature a{font-size:13px;color:var(--wine);font-weight:600}
+@media(max-width:600px){.teaching-feature{grid-template-columns:1fr}.teaching-feature-art{max-width:100%}}
+:root[data-theme="dark"] .teaching-feature-art svg{opacity:.9}
