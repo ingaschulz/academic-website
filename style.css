@@ -173,3 +173,8 @@ nav a{font-weight:500}
 :root[data-theme="dark"] .social-icon{color:#e2afbf;border-color:#55515d}
 :root[data-theme="dark"] .social-icon:hover{background:#393241;border-color:#e2afbf}
 @media(max-width:800px){.portrait-social{justify-content:flex-start}}
+
+/* Minimal portrait: remove decorative offset frame and shadow */
+.portrait-frame{padding:0!important;background:transparent!important;box-shadow:none!important;transform:none!important;border:none!important;border-radius:6px!important;overflow:hidden}
+.portrait-frame img{display:block;width:100%;border-radius:6px}
+:root[data-theme="dark"] .portrait-frame{background:transparent!important;box-shadow:none!important}
