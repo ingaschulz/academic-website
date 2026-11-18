@@ -202,5 +202,5 @@ nav a{font-weight:500}
 .personal-section .section-head p{margin-left:0;margin-right:0}
 .contact{text-align:left}
 /* Fine-tune crops without replacing the original photographs */
-.personal-grid figure:nth-child(2) .personal-photo img{object-position:62% 50%}
+.personal-grid figure:nth-child(2) .personal-photo img{object-position:62% 100%}
 .personal-grid figure:nth-child(4) .personal-photo img{object-position:68% 50%}
