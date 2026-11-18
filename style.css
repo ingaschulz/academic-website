@@ -209,3 +209,6 @@ nav a{font-weight:500}
 .personal-section .personal-photo{aspect-ratio:1 / 1}
 .personal-grid figure:nth-child(2) .personal-photo img{object-position:center}
 .personal-grid figure:nth-child(4) .personal-photo img{object-position:center}
+
+/* Shift running thumbnail slightly upward without changing gallery dimensions */
+.personal-grid figure:nth-child(2) .personal-photo img{height:108%;object-fit:cover;object-position:50% 100%;transform:translateY(-7.4%)}
