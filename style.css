@@ -204,3 +204,8 @@ nav a{font-weight:500}
 /* Fine-tune crops without replacing the original photographs */
 .personal-grid figure:nth-child(2) .personal-photo img{object-position:62% 100%}
 .personal-grid figure:nth-child(4) .personal-photo img{object-position:68% 50%}
+
+/* Square personal gallery thumbnails */
+.personal-section .personal-photo{aspect-ratio:1 / 1}
+.personal-grid figure:nth-child(2) .personal-photo img{object-position:center}
+.personal-grid figure:nth-child(4) .personal-photo img{object-position:center}
